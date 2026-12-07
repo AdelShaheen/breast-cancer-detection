@@ -1,0 +1,13 @@
+{
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "logical_cpu_count": 2,
+    "python_version": "3.13.18",
+    "scikit_learn_version": "1.6.1",
+    "xgboost_version": "3.4.1",
+    "tensorflow_version": "2.21.0",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "device": "CPU",
+    "requested_thread_limit": 1
+}
